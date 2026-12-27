@@ -1,0 +1,132 @@
+---
+layout: default
+home: true
+title: Badge Magic LED Badge
+description: Send text, drawings and animations to an LED name badge from your phone or computer, with the free Badge Magic app.
+image: /img/site/badge-hello.jpg
+---
+<section class="hero band">
+  <div>
+    <h1>Put your own message on an LED badge</h1>
+    <p class="lead">Badge Magic is a free app that sends text, drawings and animations to your badge over Bluetooth.</p>
+    <dl class="downloads">
+      <div id="android">
+        <dt>Android</dt>
+        <dd>
+          <a class="button" href="https://play.google.com/store/apps/details?id=org.fossasia.badgemagic">Google Play</a>
+          <a class="button" href="https://f-droid.org/en/packages/org.fossasia.badgemagic/">F-Droid</a>
+        </dd>
+      </div>
+      <div id="ios">
+        <dt>iPhone</dt>
+        <dd><a class="button" href="https://apps.apple.com/us/app/badge-magic/id6740176888">App Store</a></dd>
+      </div>
+      <div id="computer">
+        <dt>Computer</dt>
+        <dd><a class="button" href="https://github.com/fossasia/led-name-badge-ls32">USB upload tool</a></dd>
+      </div>
+    </dl>
+  </div>
+  <img src="img/site/badge-hello.jpg" alt="An LED badge showing the word Hello in red lights" width="1200" height="363">
+</section>
+
+<section id="get-started" class="band">
+  <h2>Get started</h2>
+  <div class="split">
+    <div>
+      <ol class="steps">
+        <li>Install the app and turn on <strong>Bluetooth</strong> on your phone. You don't need to pair the badge.</li>
+        <li>Open the app and type your text, or add icons and drawings.</li>
+        <li>Press the <strong>top button</strong> on the badge to turn it on.</li>
+        <li>Press it <strong>again</strong>. A Bluetooth icon appears on the badge.</li>
+        <li>Tap <strong>Transfer</strong> or <strong>Send</strong> in the app. Your message appears on the badge.</li>
+      </ol>
+    </div>
+    <figure>
+      <img src="img/badgemagic.jpg" alt="Two LED badges. One shows the Bluetooth icon, and a red circle marks the top button on its side." width="1200" height="846" loading="lazy">
+      <figcaption>The top button, and the Bluetooth icon after the second press</figcaption>
+    </figure>
+  </div>
+  <h3>What the buttons do</h3>
+  <table>
+    <tr><th scope="row">Top button</th><td>After Bluetooth mode, press it once more to turn the badge off.</td></tr>
+    <tr><th scope="row">Second button</th><td>Press: next stored message. Hold: change the brightness.</td></tr>
+  </table>
+</section>
+
+<section id="workshop" class="band tint">
+  <h2>Workshops</h2>
+  <p>Follow these step-by-step guides on your own, or print them on A4 paper. You don't need any experience.</p>
+  <!-- To add a workshop, copy one <li> block. To add another language, add a second link
+       next to the first one, for example with hreflang="de" and the text "PDF in German". -->
+  <ul class="workshops">
+    <li>
+      <div>
+        <h3>Draw an LED badge animation with just your phone</h3>
+        <p>You need an Android or iOS phone and a badge</p>
+      </div>
+      <p class="guides"><a class="button" href="doc/LED-badge-animation-workshop-A4.pdf" hreflang="en" aria-label="Draw an LED badge animation with just your phone, PDF in English">PDF in English</a></p>
+    </li>
+    <li>
+      <div>
+        <h3>Hack your LED badge with pixel art and animations</h3>
+        <p>You need a Linux laptop, a USB-C data cable and a badge</p>
+      </div>
+      <p class="guides"><a class="button" href="doc/BadgeMagic-workshop-guide-A4.pdf" hreflang="en" aria-label="Hack your LED badge with pixel art and animations, PDF in English">PDF in English</a></p>
+    </li>
+    <li>
+      <div>
+        <h3>Program an LED badge with Python</h3>
+        <p>You need a Linux laptop, a USB-C data cable and a badge</p>
+      </div>
+      <p class="guides"><a class="button" href="doc/LED-badge-Python-workshop-A4.pdf" hreflang="en" aria-label="Program an LED badge with Python, PDF in English">PDF in English</a>
+        <a class="button" href="doc/LED-badge-Python-workshop-A4-DE.pdf" hreflang="de" aria-label="Program an LED badge with Python, PDF in German">PDF in German</a></p>
+    </li>
+  </ul>
+  <h3 id="art">Share your art</h3>
+  <p>Find designs for your badge in the <a href="https://github.com/fossasia/badgemagic-art">Badge Magic art collection</a>, or add your own. The pixel art workshop shows you how.</p>
+</section>
+
+<section id="screenshots" class="band showcase">
+  <div>
+    <h2>From the app to the badge</h2>
+    <p>The app shows a preview of your badge while you type, add icons and try effects.</p>
+  </div>
+  <ul class="shots">
+    <li><img src="img/site/badge-hello.jpg" alt="Badge showing Hello" width="1200" height="363" loading="lazy"><a href="img/screen-1.jpg"><img src="img/site/app-text.jpg" alt="App screen with the text Hello" width="480" height="640" loading="lazy"></a>Text</li>
+    <li><img src="img/site/badge-icons.jpg" alt="Badge showing two icons" width="1200" height="369" loading="lazy"><a href="img/screen-2.jpg"><img src="img/site/app-icons.jpg" alt="App screen with two icons" width="480" height="640" loading="lazy"></a>Icons</li>
+    <li><img src="img/site/badge-invert.jpg" alt="Badge showing the same icons with light and dark swapped" width="1200" height="376" loading="lazy"><a href="img/screen-3.jpg"><img src="img/site/app-invert.jpg" alt="App screen with the Invert LED effect turned on" width="480" height="640" loading="lazy"></a>Effects</li>
+  </ul>
+</section>
+
+<section id="development" class="band tint">
+  <h2>For developers</h2>
+  <div class="columns">
+    <div>
+      <h3>Apps and tools</h3>
+      <ul>
+        <li><a href="https://github.com/fossasia/badgemagic-app">Badge Magic app</a>: Flutter app for Android, iOS, Linux, macOS and Windows</li>
+        <li><a href="https://github.com/fossasia/led-name-badge-ls32">Python app</a></li>
+        <li><a href="https://github.com/fossasia/badgemagic-rs">Rust app</a></li>
+        <li><a href="https://github.com/fossasia/badgemagic-go">Go app</a></li>
+        <li><a href="https://github.com/fossasia/badgemagic-art">Badge Magic art</a>: pixel art and animations for the badge</li>
+      </ul>
+    </div>
+    <div id="hardware">
+      <h3>Firmware and hardware</h3>
+      <ul>
+        <li><a href="https://github.com/fossasia/badgemagic-firmware">Badge Magic firmware</a></li>
+        <li><a href="https://github.com/fossasia/badgemagic-hardware">Badge Magic hardware</a></li>
+        <li><a href="https://github.com/fossasia/badgemagic-case">Badge Magic case</a></li>
+      </ul>
+    </div>
+    <div id="third-party-firmware">
+      <h3>Third-party firmware</h3>
+      <ul>
+        <li><a href="https://puck.moe/git/badgewitch">badgewitch</a>: firmware with an enhanced menu</li>
+        <li><a href="https://git.chaostreffbern.ch/ceemos/rustbadge">rustbadge</a>: Rust demo of two-level shading</li>
+      </ul>
+      <p class="note">Developed by the community. The authors are not affiliated with FOSSASIA.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" type="image/png" href="{{ '/img/app_icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="top band">
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/img/app_icon.svg' | relative_url }}" alt="" width="36" height="36">Badge Magic</a>
+    <nav aria-label="Main">
+      <a href="{{ '/#get-started' | relative_url }}">Get started</a>
+      <a href="{{ '/#workshop' | relative_url }}">Workshops</a>
+      <a href="{{ '/#development' | relative_url }}">Developers</a>
+    </nav>
+  </header>
+
+  <main id="content">
+  {% if page.home %}
+    {{ content }}
+  {% else %}
+    <div class="band text">
+      {{ content }}
+    </div>
+  {% endif %}
+  </main>
+
+  <footer class="band">
+    <p>Badge Magic is an open source project by <a href="https://fossasia.org">FOSSASIA</a>.</p>
+    <nav aria-label="Footer">
+      <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/shop/' | relative_url }}">Shop</a>
+      <a href="https://github.com/fossasia/badgemagic.fossasia.org">Edit this website</a>
+    </nav>
+  </footer>
+</body>
+</html>
