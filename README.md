@@ -68,7 +68,11 @@ The **second button** on the LED Badge serves multiple functions:
 
 ## Workshop
 
-* [Python Workshop (Google Doc)](https://docs.google.com/document/d/1Ax9lLDBA7hwRKgq2kBHhTh892YbRXS-ZGYeldZXPOwY/edit?tab=t.0)
+Step-by-step guides to follow on your own or print on A4 paper (PDF). You don't need any experience.
+
+* [Draw an animation on an LED badge](doc/LED-badge-animation-workshop-A4.pdf): for Android or iOS phones, with the Badge Magic app
+* [Hack your LED badge with pixel art and animations](doc/BadgeMagic-workshop-guide-A4.pdf): for Linux laptops, with a USB-C cable
+* [Program an LED badge with Python](doc/LED-badge-Python-workshop-A4.pdf): for Linux laptops, with a USB-C cable
 
 ## Development
 
