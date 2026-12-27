@@ -65,6 +65,7 @@ th { white-space: nowrap; }
 .workshops h3 { margin: 0 0 4px; }
 .workshops p { margin: 0; }
 .workshops div p { color: var(--soft); }
+.workshops div .warning { color: #a8161c; margin-top: 4px; }
 .guides { display: flex; flex-wrap: wrap; gap: 10px; }
 
 .showcase { display: grid; grid-template-columns: 1fr 2.4fr; gap: 24px 56px; align-items: center; }
