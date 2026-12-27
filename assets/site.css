@@ -1,9 +1,9 @@
 :root {
   --red: #c62026;
   --ink: #1d1616;
-  --soft: #5c5050;
-  --tint: #fbeeed;
-  --line: #e6d3d2;
+  --soft: #57575c;
+  --tint: #f3f3f4;
+  --line: #dcdcdf;
 }
 * { box-sizing: border-box; min-width: 0; }
 html { color-scheme: light; scroll-behavior: smooth; }
